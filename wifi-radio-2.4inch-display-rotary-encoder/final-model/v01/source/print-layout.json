@@ -1,0 +1,674 @@
+{
+  "title": "Picture Tube | Streamline Bands | A1 mini",
+  "plates": [
+    {
+      "name": "Cabinet sleeve",
+      "parts": [
+        {
+          "name": "Cabinet-Sleeve",
+          "path": "../STL/Cabinet-Sleeve.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            1,
+            0,
+            31.000000774860382,
+            58.0,
+            49.5
+          ],
+          "supports": true
+        }
+      ]
+    },
+    {
+      "name": "Fascia and rear cover",
+      "parts": [
+        {
+          "name": "Fascia-Streamline-Bands",
+          "path": "../STL/Fascia-Streamline-Bands.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            90.0,
+            49.0,
+            -0.0
+          ]
+        },
+        {
+          "name": "Rear-Cover",
+          "path": "../STL/Rear-Cover.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            1,
+            0,
+            31.0,
+            99.0,
+            52.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Finish and fittings",
+      "parts": [
+        {
+          "name": "Bezel-TFT-49p8x37p6",
+          "path": "../STL/Bezel-TFT-49p8x37p6.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            53.0,
+            36.0,
+            -0.0
+          ]
+        },
+        {
+          "name": "Knob-Fluted-18mm",
+          "path": "../STL/Knob-Fluted-18mm.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            122.0,
+            23.023317337036133,
+            -0.0
+          ]
+        },
+        {
+          "name": "Knob-Socket-D-6mm",
+          "path": "../STL/Knob-Socket-D-6mm.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            147.0,
+            23.010789394378662,
+            -0.0
+          ]
+        },
+        {
+          "name": "Encoder-Collar-Floating",
+          "path": "../STL/Encoder-Collar-Floating.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            111.0,
+            49.0,
+            -0.0
+          ]
+        },
+        {
+          "name": "USB-Plate-12x6",
+          "path": "../STL/USB-Plate-12x6.stl",
+          "transform": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            -1,
+            0,
+            0,
+            181.00000095367432,
+            14.0,
+            -0.029999999329447746
+          ]
+        },
+        {
+          "name": "Antenna-White-Rod",
+          "path": "../STL/Antenna-White-Rod.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            -28.900001525878906,
+            35.0,
+            -66.19999694824219
+          ]
+        },
+        {
+          "name": "Antenna-Paintable-Tip",
+          "path": "../STL/Antenna-Paintable-Tip.stl",
+          "transform": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            -1,
+            0,
+            0,
+            164.8499984741211,
+            35.0,
+            -38.0
+          ]
+        },
+        {
+          "name": "Antenna-Hinge",
+          "path": "../STL/Antenna-Hinge.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            8.349998474121094,
+            36.0,
+            -64.0
+          ]
+        },
+        {
+          "name": "Antenna-Rest-Clip",
+          "path": "../STL/Antenna-Rest-Clip.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            84.0,
+            36.0,
+            -64.0
+          ]
+        },
+        {
+          "name": "Brass-Rule-25mm",
+          "path": "../STL/Brass-Rule-25mm.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            29.0,
+            105.0,
+            -0.0
+          ]
+        },
+        {
+          "name": "PCB-Lower-Saddle-Left",
+          "path": "../STL/PCB-Lower-Saddle-Left.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            30.0,
+            82.50000095367432,
+            -3.200000047683716
+          ]
+        },
+        {
+          "name": "PCB-Lower-Saddle-Right",
+          "path": "../STL/PCB-Lower-Saddle-Right.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            -20.0,
+            82.50000095367432,
+            -3.200000047683716
+          ]
+        },
+        {
+          "name": "PCB-Upper-Keeper-Left",
+          "path": "../STL/PCB-Upper-Keeper-Left.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            -1,
+            68.0,
+            135.49999904632568,
+            60.79999923706055
+          ]
+        },
+        {
+          "name": "PCB-Upper-Keeper-Right",
+          "path": "../STL/PCB-Upper-Keeper-Right.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            -1,
+            18.0,
+            135.49999904632568,
+            60.79999923706055
+          ]
+        },
+        {
+          "name": "Cabinet-Foot 1",
+          "path": "../STL/Cabinet-Foot.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            31.0,
+            138.0,
+            2.0
+          ]
+        },
+        {
+          "name": "Cabinet-Foot 2",
+          "path": "../STL/Cabinet-Foot.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            53.0,
+            138.0,
+            2.0
+          ]
+        },
+        {
+          "name": "Cabinet-Foot 3",
+          "path": "../STL/Cabinet-Foot.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            75.0,
+            138.0,
+            2.0
+          ]
+        },
+        {
+          "name": "Cabinet-Foot 4",
+          "path": "../STL/Cabinet-Foot.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            97.0,
+            138.0,
+            2.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Optional fitting alternatives",
+      "parts": [
+        {
+          "name": "Bezel-TFT-51p5x39p0",
+          "path": "../STL/Bezel-TFT-51p5x39p0.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            90.0,
+            40.0,
+            -0.0
+          ]
+        },
+        {
+          "name": "Encoder-Collar-Piloted",
+          "path": "../STL/Encoder-Collar-Piloted.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            24.0,
+            88.0,
+            -0.0
+          ]
+        },
+        {
+          "name": "USB-Plate-Direct-Access",
+          "path": "../STL/USB-Plate-Direct-Access.stl",
+          "transform": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            -1,
+            0,
+            0,
+            87.00000095367432,
+            53.0,
+            -0.029999999329447746
+          ]
+        },
+        {
+          "name": "USB-Plate-Blank",
+          "path": "../STL/USB-Plate-Blank.stl",
+          "transform": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            -1,
+            0,
+            0,
+            136.00000095367432,
+            53.0,
+            -0.029999999329447746
+          ]
+        },
+        {
+          "name": "Knob-Socket-Round-6mm",
+          "path": "../STL/Knob-Socket-Round-6mm.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            139.0,
+            88.0,
+            -0.0
+          ]
+        },
+        {
+          "name": "Knob-Socket-Blank",
+          "path": "../STL/Knob-Socket-Blank.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            161.0,
+            88.0,
+            -0.0
+          ]
+        },
+        {
+          "name": "Knob-Socket-Round-7mm",
+          "path": "../STL/Knob-Socket-Round-7mm.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            24.0,
+            110.01078939437866,
+            -0.0
+          ]
+        },
+        {
+          "name": "PCB-Lower-Saddle-Left-50p7",
+          "path": "../STL/PCB-Lower-Saddle-Left-50p7.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            -1.0,
+            109.50000095367432,
+            -3.200000047683716
+          ]
+        },
+        {
+          "name": "PCB-Lower-Saddle-Right-50p7",
+          "path": "../STL/PCB-Lower-Saddle-Right-50p7.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            -50.0,
+            109.50000095367432,
+            -3.200000047683716
+          ]
+        },
+        {
+          "name": "PCB-Upper-Keeper-Left-50p7",
+          "path": "../STL/PCB-Upper-Keeper-Left-50p7.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            -1,
+            39.0,
+            162.49999904632568,
+            60.79999923706055
+          ]
+        },
+        {
+          "name": "PCB-Upper-Keeper-Right-50p7",
+          "path": "../STL/PCB-Upper-Keeper-Right-50p7.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            -1,
+            -10.0,
+            162.49999904632568,
+            60.79999923706055
+          ]
+        },
+        {
+          "name": "PCB-Lower-Saddle-Left-55p5",
+          "path": "../STL/PCB-Lower-Saddle-Left-55p5.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            79.0,
+            109.50000095367432,
+            -3.200000047683716
+          ]
+        },
+        {
+          "name": "PCB-Lower-Saddle-Right-55p5",
+          "path": "../STL/PCB-Lower-Saddle-Right-55p5.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            30.0,
+            109.50000095367432,
+            -3.200000047683716
+          ]
+        },
+        {
+          "name": "PCB-Upper-Keeper-Left-55p5",
+          "path": "../STL/PCB-Upper-Keeper-Left-55p5.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            -1,
+            119.0,
+            162.49999904632568,
+            60.79999923706055
+          ]
+        },
+        {
+          "name": "PCB-Upper-Keeper-Right-55p5",
+          "path": "../STL/PCB-Upper-Keeper-Right-55p5.stl",
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            -1,
+            70.0,
+            162.49999904632568,
+            60.79999923706055
+          ]
+        }
+      ]
+    }
+  ]
+}
